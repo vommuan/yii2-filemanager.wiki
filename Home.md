@@ -1,5 +1,5 @@
 Welcome to the yii2-filemanager wiki!
 
-[English](Documentation-in-English)
+[English](Documentation)
 
-[Русский](Документация на русском языке)
+[Русский](Документация)
